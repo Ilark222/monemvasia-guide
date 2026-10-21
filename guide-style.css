@@ -137,7 +137,7 @@
 
         summary{
             list-style: none;
-        }
+        } 
 
        
 
@@ -333,11 +333,10 @@
 
 
         /* Μεγάλο κουμπί */
-        .big-summary , .phones {
+        .big-summary , .phones, .food-menu-btn {
             display: block;
             margin: 12px 16px;
             
-            font-weight: 700;
             padding: 10px 15px;
             border: 2px solid var(--border);
             border-radius: var(--radius);
@@ -348,6 +347,9 @@
             
             text-align: center;
         }
+        .phones{
+            font-weight: 700;
+        }
       
 
         #welcome-panel[open] .big-summary {
@@ -357,7 +359,7 @@
 
 
     /* Το σώμα του panel - to swma poy filo3enei kate kathgoria  */
-        .panel-body {
+        .placesDestinations-body, .food-recommendations {
             margin: 30px auto;
              padding: 12px;
 
@@ -368,7 +370,7 @@
              
         }
 
-        .subsection-summary{
+        .subsection-summary,.foodplace{
             display:block;
              margin: 10px auto;
             padding: 12px 14px;
@@ -608,7 +610,7 @@
   .Location, .after-arrival, .contact-us, .when-you-leave, .big-summary, .phones{
     margin: 10px 10px;   /* αντί για 12px 16px */
     padding: 8px 13px;
-    letter-spacing: 1px;
+    letter-spacing: 0px;
   }
   .card-content{
     padding:0px;
